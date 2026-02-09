@@ -1,0 +1,2057 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AFUWA Clean Environment - Professional Sanitation Services</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&family=Montserrat:wght@400;500;600;700;800&display=swap">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        :root {
+            --primary: #1A7F5E;
+            --primary-light: #2E8B57;
+            --primary-dark: #0F5C3F;
+            --secondary: #FF6B35;
+            --accent: #00A8E8;
+            --accent2: #9C27B0;
+            --light: #F8F9FA;
+            --dark: #1E3A2C;
+            --gray: #6C757D;
+            --success: #4CAF50;
+            --warning: #FF9800;
+            --danger: #F44336;
+            --shadow: 0 10px 30px rgba(0,0,0,0.1);
+            --shadow-heavy: 0 15px 40px rgba(0,0,0,0.15);
+            --transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            --gradient-primary: linear-gradient(135deg, var(--primary), var(--primary-light));
+            --gradient-secondary: linear-gradient(135deg, var(--secondary), #FF8B3D);
+            --gradient-accent: linear-gradient(135deg, var(--accent), #00C6FF);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            line-height: 1.7;
+            color: var(--dark);
+            background-color: #f9f9f9;
+            overflow-x: hidden;
+            scroll-behavior: smooth;
+        }
+
+        h1, h2, h3, h4, h5 {
+            font-family: 'Montserrat', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+            margin-bottom: 1rem;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 1300px;
+            margin: 0 auto;
+            padding: 0 25px;
+        }
+
+        section {
+            padding: 100px 0;
+            position: relative;
+        }
+
+        /* Header & Navigation - Enhanced */
+        header {
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: var(--shadow);
+            position: fixed;
+            width: 100%;
+            top: 0;
+            z-index: 1000;
+            transition: var(--transition);
+            backdrop-filter: blur(10px);
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 18px 25px;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            text-decoration: none;
+        }
+
+        .logo-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            font-size: 24px;
+            font-weight: 800;
+            margin-right: 12px;
+            box-shadow: 0 5px 15px rgba(26, 127, 94, 0.3);
+            transition: var(--transition);
+        }
+
+        .logo:hover .logo-icon {
+            transform: rotate(15deg) scale(1.1);
+        }
+
+        .logo-text {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 26px;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .logo-text span {
+            color: var(--secondary);
+            display: block;
+            font-size: 14px;
+            font-weight: 600;
+            letter-spacing: 2px;
+            margin-top: 2px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+        }
+
+        .nav-links li {
+            margin-left: 35px;
+            position: relative;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: var(--dark);
+            font-weight: 600;
+            transition: var(--transition);
+            position: relative;
+            padding: 5px 0;
+            font-size: 16px;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a:after {
+            content: '';
+            position: absolute;
+            width: 0;
+            height: 3px;
+            background: var(--gradient-secondary);
+            left: 0;
+            bottom: 0;
+            transition: var(--transition);
+            border-radius: 3px;
+        }
+
+        .nav-links a:hover:after {
+            width: 100%;
+        }
+
+        .mobile-menu-btn {
+            display: none;
+            width: 50px;
+            height: 50px;
+            background: var(--gradient-primary);
+            border: none;
+            border-radius: 10px;
+            color: white;
+            font-size: 22px;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 5px 15px rgba(26, 127, 94, 0.3);
+        }
+
+        .mobile-menu-btn:hover {
+            transform: scale(1.05);
+            background: var(--primary-dark);
+        }
+
+        /* Hero Section - Enhanced */
+        .hero {
+            background: linear-gradient(rgba(30, 58, 44, 0.85), rgba(26, 127, 94, 0.9)), url('https://images.unsplash.com/photo-1542601906990-b4d3fb778b09?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1470&q=80');
+            background-size: cover;
+            background-position: center;
+            background-attachment: fixed;
+            color: white;
+            text-align: center;
+            padding: 200px 0 120px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero:before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--accent);
+            border-radius: 50%;
+            top: -150px;
+            right: -100px;
+            opacity: 0.1;
+            filter: blur(60px);
+        }
+
+        .hero:after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: var(--secondary);
+            border-radius: 50%;
+            bottom: -200px;
+            left: -150px;
+            opacity: 0.1;
+            filter: blur(60px);
+        }
+
+        .hero h1 {
+            font-size: 4rem;
+            margin-bottom: 25px;
+            opacity: 0;
+            animation: fadeInUp 1s 0.3s forwards;
+            text-shadow: 0 5px 15px rgba(0,0,0,0.2);
+            line-height: 1.1;
+        }
+
+        .hero .tagline {
+            color: var(--secondary);
+            font-weight: 700;
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            opacity: 0;
+            animation: fadeInUp 1s 0.6s forwards;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .hero p {
+            font-size: 1.3rem;
+            max-width: 800px;
+            margin: 0 auto 40px;
+            opacity: 0;
+            animation: fadeInUp 1s 0.9s forwards;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .cta-button {
+            display: inline-block;
+            background: var(--gradient-secondary);
+            color: white;
+            padding: 18px 45px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            font-size: 1.2rem;
+            transition: var(--transition);
+            box-shadow: 0 10px 25px rgba(255, 107, 53, 0.4);
+            opacity: 0;
+            animation: fadeInUp 1s 1.2s forwards;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            letter-spacing: 1px;
+        }
+
+        .cta-button:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: var(--gradient-primary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .cta-button:hover:before {
+            width: 100%;
+        }
+
+        .cta-button:hover {
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 15px 30px rgba(255, 107, 53, 0.5);
+        }
+
+        /* Services Section - Enhanced */
+        .services {
+            background-color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .services:before {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: var(--accent);
+            border-radius: 50%;
+            top: -200px;
+            right: -200px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 80px;
+            position: relative;
+        }
+
+        .section-title h2 {
+            font-size: 3rem;
+            color: var(--primary);
+            display: inline-block;
+            position: relative;
+        }
+
+        .section-title h2:after {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 5px;
+            background: var(--gradient-secondary);
+            bottom: -15px;
+            left: 50%;
+            transform: translateX(-50%);
+            border-radius: 5px;
+        }
+
+        .section-title p {
+            color: var(--gray);
+            max-width: 700px;
+            margin: 25px auto 0;
+            font-size: 1.1rem;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 35px;
+        }
+
+        .service-card {
+            background: white;
+            border-radius: 15px;
+            padding: 40px 30px;
+            text-align: center;
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border-bottom: 5px solid transparent;
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .service-card:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 5px;
+            background: var(--gradient-primary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .service-card:hover {
+            transform: translateY(-15px);
+            box-shadow: var(--shadow-heavy);
+        }
+
+        .service-card:hover:before {
+            height: 100%;
+        }
+
+        .service-card:hover .service-icon,
+        .service-card:hover h3,
+        .service-card:hover p {
+            color: white;
+        }
+
+        .service-icon {
+            font-size: 3.5rem;
+            color: var(--primary);
+            margin-bottom: 25px;
+            transition: var(--transition);
+        }
+
+        .service-card h3 {
+            font-size: 1.7rem;
+            margin-bottom: 20px;
+            transition: var(--transition);
+        }
+
+        .service-card p {
+            transition: var(--transition);
+        }
+
+        /* Process Section - Enhanced with Working Bar */
+        .process {
+            background-color: #f0f7f4;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .process:after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--secondary);
+            border-radius: 50%;
+            bottom: -150px;
+            right: -100px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .process-container {
+            max-width: 1100px;
+            margin: 0 auto;
+        }
+
+        .process-steps {
+            display: flex;
+            justify-content: space-between;
+            position: relative;
+            margin-top: 80px;
+            flex-wrap: wrap;
+        }
+
+        .process-line {
+            position: absolute;
+            width: 80%;
+            height: 8px;
+            background: linear-gradient(to right, var(--primary), var(--secondary), var(--accent));
+            top: 60px;
+            left: 10%;
+            z-index: 1;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+        }
+
+        .process-line-fill {
+            position: absolute;
+            top: 0;
+            left: 0;
+            height: 100%;
+            width: 0;
+            background: linear-gradient(to right, var(--primary), var(--secondary), var(--accent));
+            border-radius: 10px;
+            transition: width 1.5s ease;
+        }
+
+        .step {
+            text-align: center;
+            position: relative;
+            z-index: 2;
+            flex: 1;
+            min-width: 200px;
+            margin-bottom: 40px;
+            padding: 0 15px;
+        }
+
+        .step-number {
+            width: 100px;
+            height: 100px;
+            background: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 25px;
+            font-size: 2.5rem;
+            font-weight: 800;
+            color: var(--primary);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            border: 8px solid #f0f7f4;
+            position: relative;
+        }
+
+        .step-number:before {
+            content: '';
+            position: absolute;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            border: 2px dashed var(--primary);
+            opacity: 0.3;
+            animation: rotate 20s linear infinite;
+        }
+
+        .step:hover .step-number {
+            background: var(--gradient-primary);
+            color: white;
+            transform: scale(1.15) rotate(5deg);
+            box-shadow: 0 15px 30px rgba(26, 127, 94, 0.3);
+        }
+
+        .step h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+        }
+
+        /* CEO Profile Section - Enhanced */
+        .ceo-profile {
+            background-color: white;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .ceo-profile:before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--accent2);
+            border-radius: 50%;
+            top: -150px;
+            left: -100px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .ceo-container {
+            display: flex;
+            align-items: center;
+            gap: 70px;
+        }
+
+        .ceo-image {
+            flex: 1;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: var(--shadow-heavy);
+            transition: var(--transition);
+            position: relative;
+        }
+
+        .ceo-image:hover {
+            transform: translateY(-10px) scale(1.02);
+            box-shadow: 0 25px 50px rgba(0,0,0,0.2);
+        }
+
+        .ceo-image img {
+            width: 100%;
+            height: auto;
+            display: block;
+            transition: var(--transition);
+        }
+
+        .ceo-image:hover img {
+            transform: scale(1.05);
+        }
+
+        .ceo-info {
+            flex: 1;
+        }
+
+        .ceo-info h3 {
+            color: var(--primary);
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+        }
+
+        .ceo-title {
+            color: var(--secondary);
+            font-size: 1.4rem;
+            margin-bottom: 25px;
+            font-weight: 600;
+        }
+
+        .ceo-info p {
+            margin-bottom: 20px;
+            font-size: 1.1rem;
+        }
+
+        .ceo-contact-info {
+            background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+            padding: 25px;
+            border-radius: 15px;
+            margin-top: 30px;
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .ceo-contact-info h4 {
+            color: var(--primary);
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+        }
+
+        .ceo-contact-info h4 i {
+            margin-right: 10px;
+            color: var(--secondary);
+        }
+
+        /* Contact Section - Enhanced with WhatsApp & Email */
+        .contact {
+            background-color: #f0f7f4;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .contact:after {
+            content: '';
+            position: absolute;
+            width: 400px;
+            height: 400px;
+            background: var(--primary);
+            border-radius: 50%;
+            bottom: -200px;
+            right: -200px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .contact-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 60px;
+        }
+
+        .contact-info {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-heavy);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .contact-info:before {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: var(--accent);
+            border-radius: 50%;
+            top: -50px;
+            right: -50px;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .contact-info h3 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-size: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .contact-info h3:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-secondary);
+            bottom: -10px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .contact-method {
+            display: flex;
+            align-items: center;
+            margin-bottom: 30px;
+            padding: 20px;
+            background: #f8f9fa;
+            border-radius: 15px;
+            transition: var(--transition);
+        }
+
+        .contact-method:hover {
+            background: white;
+            transform: translateX(10px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+        }
+
+        .contact-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 20px;
+            font-size: 1.5rem;
+            transition: var(--transition);
+        }
+
+        .contact-method:hover .contact-icon {
+            transform: scale(1.1) rotate(10deg);
+            background: var(--gradient-secondary);
+        }
+
+        .contact-form {
+            background: white;
+            padding: 40px;
+            border-radius: 20px;
+            box-shadow: var(--shadow-heavy);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .contact-form:before {
+            content: '';
+            position: absolute;
+            width: 100px;
+            height: 100px;
+            background: var(--secondary);
+            border-radius: 50%;
+            bottom: -50px;
+            left: -50px;
+            opacity: 0.1;
+            z-index: -1;
+        }
+
+        .contact-form h3 {
+            color: var(--primary);
+            margin-bottom: 30px;
+            font-size: 2rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .contact-form h3:after {
+            content: '';
+            position: absolute;
+            width: 60px;
+            height: 4px;
+            background: var(--gradient-accent);
+            bottom: -10px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .form-group {
+            margin-bottom: 25px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 10px;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .form-control {
+            width: 100%;
+            padding: 16px 20px;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            font-family: 'Poppins', sans-serif;
+            transition: var(--transition);
+            font-size: 1rem;
+        }
+
+        .form-control:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 4px rgba(26, 127, 94, 0.1);
+        }
+
+        .contact-buttons {
+            display: flex;
+            gap: 15px;
+            margin-top: 30px;
+        }
+
+        .submit-btn {
+            flex: 1;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            padding: 18px;
+            border-radius: 12px;
+            font-weight: 700;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.1rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 25px rgba(26, 127, 94, 0.3);
+        }
+
+        .whatsapp-btn {
+            background: var(--gradient-secondary);
+        }
+
+        .whatsapp-btn:hover {
+            box-shadow: 0 15px 25px rgba(255, 107, 53, 0.3);
+        }
+
+        .email-btn {
+            background: var(--gradient-accent);
+        }
+
+        .email-btn:hover {
+            box-shadow: 0 15px 25px rgba(0, 168, 232, 0.3);
+        }
+
+        /* Developer Section - Enhanced */
+        .developer {
+            background: linear-gradient(135deg, var(--primary), var(--primary-dark));
+            color: white;
+            text-align: center;
+            padding: 100px 0;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .developer:before {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: white;
+            border-radius: 50%;
+            top: -150px;
+            right: -100px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .developer:after {
+            content: '';
+            position: absolute;
+            width: 300px;
+            height: 300px;
+            background: var(--secondary);
+            border-radius: 50%;
+            bottom: -150px;
+            left: -100px;
+            opacity: 0.05;
+            filter: blur(60px);
+        }
+
+        .developer h3 {
+            color: white;
+            margin-bottom: 20px;
+            font-size: 2.5rem;
+        }
+
+        .developer p {
+            max-width: 700px;
+            margin: 0 auto 30px;
+            font-size: 1.2rem;
+            color: rgba(255, 255, 255, 0.9);
+        }
+
+        .developer-contact {
+            display: inline-flex;
+            align-items: center;
+            background: white;
+            color: var(--primary);
+            padding: 18px 35px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: 700;
+            transition: var(--transition);
+            margin-top: 20px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+            position: relative;
+            overflow: hidden;
+            z-index: 1;
+            font-size: 1.2rem;
+        }
+
+        .developer-contact:before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 0;
+            height: 100%;
+            background: var(--gradient-secondary);
+            transition: var(--transition);
+            z-index: -1;
+        }
+
+        .developer-contact:hover:before {
+            width: 100%;
+        }
+
+        .developer-contact:hover {
+            color: white;
+            transform: translateY(-8px) scale(1.05);
+            box-shadow: 0 20px 35px rgba(0,0,0,0.3);
+        }
+
+        .developer-contact i {
+            margin-right: 12px;
+            font-size: 1.4rem;
+        }
+
+        /* Footer - Enhanced */
+        footer {
+            background: var(--dark);
+            color: white;
+            padding: 80px 0 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .footer-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 50px;
+            margin-bottom: 60px;
+        }
+
+        .footer-logo {
+            font-size: 2rem;
+            font-weight: 800;
+            color: white;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-logo span {
+            color: var(--secondary);
+            margin-left: 5px;
+        }
+
+        .footer-about p {
+            margin-bottom: 30px;
+            color: rgba(255, 255, 255, 0.8);
+        }
+
+        .social-links {
+            display: flex;
+            gap: 15px;
+        }
+
+        .social-links a {
+            width: 50px;
+            height: 50px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: white;
+            transition: var(--transition);
+            font-size: 1.2rem;
+        }
+
+        .social-links a:hover {
+            background: var(--primary);
+            transform: translateY(-5px) rotate(5deg);
+        }
+
+        .footer-links h4 {
+            color: white;
+            margin-bottom: 25px;
+            font-size: 1.4rem;
+            position: relative;
+            display: inline-block;
+        }
+
+        .footer-links h4:after {
+            content: '';
+            position: absolute;
+            width: 40px;
+            height: 3px;
+            background: var(--secondary);
+            bottom: -8px;
+            left: 0;
+            border-radius: 2px;
+        }
+
+        .footer-links ul {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 15px;
+        }
+
+        .footer-links a {
+            color: rgba(255, 255, 255, 0.8);
+            text-decoration: none;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+        }
+
+        .footer-links a:hover {
+            color: var(--secondary);
+            padding-left: 10px;
+        }
+
+        .footer-links a i {
+            margin-right: 10px;
+            width: 20px;
+            text-align: center;
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 40px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: rgba(255, 255, 255, 0.6);
+            font-size: 0.95rem;
+        }
+
+        /* Chatbot - Enhanced with 11 Options */
+        .chatbot-container {
+            position: fixed;
+            bottom: 40px;
+            right: 40px;
+            z-index: 1000;
+        }
+
+        .chatbot-toggle {
+            width: 70px;
+            height: 70px;
+            background: var(--gradient-primary);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(26, 127, 94, 0.4);
+            transition: var(--transition);
+            position: relative;
+            z-index: 2;
+        }
+
+        .chatbot-toggle:hover {
+            background: var(--gradient-secondary);
+            transform: scale(1.1) rotate(15deg);
+            box-shadow: 0 15px 30px rgba(255, 107, 53, 0.5);
+        }
+
+        .chatbot-toggle:after {
+            content: '';
+            position: absolute;
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            border: 2px solid var(--primary);
+            animation: pulse 2s infinite;
+            z-index: -1;
+        }
+
+        .chatbot-window {
+            position: absolute;
+            bottom: 90px;
+            right: 0;
+            width: 380px;
+            background: white;
+            border-radius: 20px;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.2);
+            overflow: hidden;
+            display: none;
+            animation: slideUp 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+            z-index: 1;
+            border: 1px solid rgba(0,0,0,0.05);
+        }
+
+        .chatbot-header {
+            background: var(--gradient-primary);
+            color: white;
+            padding: 20px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .chatbot-header h4 {
+            margin: 0;
+            color: white;
+            font-size: 1.3rem;
+            display: flex;
+            align-items: center;
+        }
+
+        .chatbot-header h4 i {
+            margin-right: 10px;
+        }
+
+        .close-chatbot {
+            background: rgba(255, 255, 255, 0.2);
+            border: none;
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            font-size: 22px;
+            cursor: pointer;
+            transition: var(--transition);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .close-chatbot:hover {
+            background: rgba(255, 255, 255, 0.3);
+            transform: rotate(90deg);
+        }
+
+        .chatbot-body {
+            padding: 25px;
+            height: 350px;
+            overflow-y: auto;
+            background: #f8f9fa;
+        }
+
+        .chat-message {
+            margin-bottom: 20px;
+            display: flex;
+        }
+
+        .bot-message {
+            justify-content: flex-start;
+        }
+
+        .user-message {
+            justify-content: flex-end;
+        }
+
+        .message-content {
+            max-width: 80%;
+            padding: 15px 20px;
+            border-radius: 20px;
+            position: relative;
+            animation: messageAppear 0.3s ease;
+        }
+
+        .bot-message .message-content {
+            background: white;
+            color: var(--dark);
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+            border-bottom-left-radius: 5px;
+        }
+
+        .user-message .message-content {
+            background: var(--gradient-primary);
+            color: white;
+            box-shadow: 0 5px 15px rgba(26, 127, 94, 0.2);
+            border-bottom-right-radius: 5px;
+        }
+
+        .quick-questions {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .quick-question {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 12px;
+            padding: 12px 15px;
+            text-align: center;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 0.85rem;
+            font-weight: 600;
+            color: var(--dark);
+        }
+
+        .quick-question:hover {
+            background: var(--gradient-primary);
+            color: white;
+            border-color: var(--primary);
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(26, 127, 94, 0.2);
+        }
+
+        .chatbot-input {
+            display: flex;
+            padding: 20px;
+            border-top: 1px solid #eee;
+            background: white;
+        }
+
+        .chatbot-input input {
+            flex: 1;
+            padding: 15px 20px;
+            border: 2px solid #e9ecef;
+            border-radius: 50px;
+            margin-right: 15px;
+            font-family: 'Poppins', sans-serif;
+            transition: var(--transition);
+        }
+
+        .chatbot-input input:focus {
+            border-color: var(--primary);
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(26, 127, 94, 0.1);
+        }
+
+        .send-btn {
+            width: 60px;
+            height: 60px;
+            background: var(--gradient-primary);
+            color: white;
+            border: none;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: var(--transition);
+            font-size: 1.2rem;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .send-btn:hover {
+            background: var(--gradient-secondary);
+            transform: scale(1.1) rotate(15deg);
+        }
+
+        /* Animations */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(40px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px) scale(0.9);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0) scale(1);
+            }
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(1);
+                opacity: 1;
+            }
+            50% {
+                transform: scale(1.05);
+                opacity: 0.8;
+            }
+            100% {
+                transform: scale(1);
+                opacity: 1;
+            }
+        }
+
+        @keyframes rotate {
+            from {
+                transform: rotate(0deg);
+            }
+            to {
+                transform: rotate(360deg);
+            }
+        }
+
+        @keyframes messageAppear {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes processFill {
+            from {
+                width: 0;
+            }
+            to {
+                width: 100%;
+            }
+        }
+
+        /* Scroll Animations */
+        .animated {
+            opacity: 0;
+            transform: translateY(40px);
+            transition: opacity 1s ease, transform 1s ease;
+        }
+
+        .animated.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .delay-1 {
+            transition-delay: 0.2s;
+        }
+
+        .delay-2 {
+            transition-delay: 0.4s;
+        }
+
+        .delay-3 {
+            transition-delay: 0.6s;
+        }
+
+        /* Responsive Design */
+        @media (max-width: 1200px) {
+            .hero h1 {
+                font-size: 3.2rem;
+            }
+            
+            .ceo-container {
+                gap: 50px;
+            }
+        }
+
+        @media (max-width: 992px) {
+            .hero h1 {
+                font-size: 2.8rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.5rem;
+            }
+            
+            .ceo-container {
+                flex-direction: column;
+            }
+            
+            .process-steps {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            .process-line {
+                width: 8px;
+                height: 80%;
+                left: 50%;
+                top: 0;
+                transform: translateX(-50%);
+            }
+            
+            .step {
+                margin-bottom: 60px;
+                width: 100%;
+                max-width: 300px;
+            }
+            
+            .contact-buttons {
+                flex-direction: column;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .header-container {
+                padding: 15px;
+            }
+            
+            .nav-links {
+                position: fixed;
+                top: 85px;
+                left: 0;
+                background: white;
+                width: 100%;
+                flex-direction: column;
+                align-items: center;
+                padding: 30px 0;
+                box-shadow: var(--shadow-heavy);
+                transform: translateY(-100%);
+                opacity: 0;
+                transition: var(--transition);
+                z-index: 999;
+                border-radius: 0 0 20px 20px;
+            }
+            
+            .nav-links.active {
+                transform: translateY(0);
+                opacity: 1;
+            }
+            
+            .nav-links li {
+                margin: 15px 0;
+            }
+            
+            .mobile-menu-btn {
+                display: flex;
+                align-items: center;
+                justify-content: center;
+            }
+            
+            .hero {
+                padding: 170px 0 100px;
+                background-attachment: scroll;
+            }
+            
+            .hero h1 {
+                font-size: 2.4rem;
+            }
+            
+            .section-title h2 {
+                font-size: 2.2rem;
+            }
+            
+            .contact-container {
+                grid-template-columns: 1fr;
+            }
+            
+            .chatbot-window {
+                width: 320px;
+            }
+            
+            .quick-questions {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero h1 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1.1rem;
+            }
+            
+            .cta-button {
+                padding: 16px 35px;
+                font-size: 1.1rem;
+            }
+            
+            .service-card {
+                padding: 30px 20px;
+            }
+            
+            .contact-info, .contact-form {
+                padding: 30px 25px;
+            }
+            
+            .chatbot-window {
+                width: calc(100vw - 40px);
+                right: 20px;
+            }
+            
+            .developer-contact {
+                padding: 15px 25px;
+                font-size: 1rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- Header & Navigation -->
+    <header>
+        <div class="container header-container">
+            <a href="#home" class="logo">
+                <div class="logo-icon">A</div>
+                <div class="logo-text">AFUWA<span>CLEAN ENVIRONMENT</span></div>
+            </a>
+            <button class="mobile-menu-btn" id="mobileMenuBtn">
+                <i class="fas fa-bars"></i>
+            </button>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#process">Our Process</a></li>
+                <li><a href="#ceo">CEO Profile</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="container">
+            <div class="tagline animated">Clean Spaces. Healthy Lives.</div>
+            <h1 class="animated">Professional Environmental & Sanitation Services</h1>
+            <p class="animated">AFUWA Clean Environment provides top-quality cleaning, waste management, and pest control services in Potiskum, Yobe State. We're committed to creating cleaner, healthier spaces for businesses and homes.</p>
+            <a href="#contact" class="cta-button animated">Get Your Free Quote Now</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <div class="section-title animated">
+                <h2>Our Premium Services</h2>
+                <p>We offer comprehensive environmental solutions to keep your spaces clean, safe, and healthy</p>
+            </div>
+            <div class="services-grid">
+                <div class="service-card animated delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-building"></i>
+                    </div>
+                    <h3>Office Cleaning</h3>
+                    <p>Professional cleaning services for offices, maintaining a pristine and productive work environment with attention to detail.</p>
+                </div>
+                <div class="service-card animated delay-1">
+                    <div class="service-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Residential Cleaning</h3>
+                    <p>Thorough cleaning for homes, ensuring a healthy and comfortable living space for your family with eco-friendly products.</p>
+                </div>
+                <div class="service-card animated delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-trash-alt"></i>
+                    </div>
+                    <h3>Waste Management</h3>
+                    <p>Efficient waste collection, disposal, and recycling services for a cleaner environment with sustainable practices.</p>
+                </div>
+                <div class="service-card animated delay-2">
+                    <div class="service-icon">
+                        <i class="fas fa-bug"></i>
+                    </div>
+                    <h3>Pest Control</h3>
+                    <p>Effective pest elimination and prevention services for residential and commercial properties using safe methods.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Process Section with Working Bar -->
+    <section class="process" id="process">
+        <div class="container process-container">
+            <div class="section-title animated">
+                <h2>Our Proven Process</h2>
+                <p>We follow a systematic 4-step approach to ensure the highest quality service every time</p>
+            </div>
+            <div class="process-steps">
+                <div class="process-line">
+                    <div class="process-line-fill" id="processLineFill"></div>
+                </div>
+                <div class="step animated">
+                    <div class="step-number">1</div>
+                    <h4>Consultation & Assessment</h4>
+                    <p>We listen to your needs and conduct a thorough assessment of your cleaning requirements.</p>
+                </div>
+                <div class="step animated delay-1">
+                    <div class="step-number">2</div>
+                    <h4>Customized Planning</h4>
+                    <p>We create a personalized cleaning plan tailored specifically to your space and requirements.</p>
+                </div>
+                <div class="step animated delay-2">
+                    <div class="step-number">3</div>
+                    <h4>Professional Execution</h4>
+                    <p>Our trained professionals execute the plan with precision using advanced equipment and techniques.</p>
+                </div>
+                <div class="step animated delay-3">
+                    <div class="step-number">4</div>
+                    <h4>Quality Assurance</h4>
+                    <p>We conduct thorough inspections and follow up to ensure complete satisfaction with our work.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CEO Profile Section -->
+    <section class="ceo-profile" id="ceo">
+        <div class="container">
+            <div class="section-title animated">
+                <h2>Our Leadership</h2>
+                <p>Meet the visionary behind AFUWA Clean Environment</p>
+            </div>
+            <div class="ceo-container">
+                <div class="ceo-image animated">
+                    <!-- CEO Image placeholder - Replace with actual image -->
+                    <div style="width: 100%; height: 500px; background: var(--gradient-primary); display: flex; align-items: center; justify-content: center; color: white; font-size: 5rem;">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                </div>
+                <div class="ceo-info animated">
+                    <h3>Managing Director (CEO)</h3>
+                    <div class="ceo-title">AFUWA Clean Environment</div>
+                    <p>With extensive experience in environmental management and sanitation services, our CEO leads a dedicated team committed to transforming Potiskum into a cleaner, healthier community. Under this visionary leadership, AFUWA Clean Environment has become the trusted name for professional cleaning services in Yobe State.</p>
+                    <p>Our CEO's mission is to create sustainable environmental solutions that improve public health and enhance the quality of life for all residents through innovative cleaning techniques and responsible waste management practices.</p>
+                    <div class="ceo-contact-info">
+                        <h4><i class="fas fa-id-card"></i> Official Identification</h4>
+                        <p><strong>Staff ID:</strong> AFUWA/001</p>
+                        <p><strong>Position:</strong> Managing Director (CEO)</p>
+                        <p><strong>Location:</strong> Kandahar, Opposite First Bank, Potiskum</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section with WhatsApp & Email -->
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title animated">
+                <h2>Get In Touch</h2>
+                <p>Reach out to us for professional cleaning services and free consultations</p>
+            </div>
+            <div class="contact-container">
+                <div class="contact-info animated">
+                    <h3>Contact Information</h3>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div>
+                            <h4>Our Location</h4>
+                            <p>Kandahar, Opposite First Bank, Potiskum, Yobe State, Nigeria</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div>
+                            <h4>Call Us Directly</h4>
+                            <p>08104246598<br>09072910699</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div>
+                            <h4>WhatsApp Business</h4>
+                            <p>09072910699 (Click to chat)</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-envelope"></i>
+                        </div>
+                        <div>
+                            <h4>Email Address</h4>
+                            <p>info@afuwaclean.com<br>contact@afuwaclean.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-method">
+                        <div class="contact-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div>
+                            <h4>Working Hours</h4>
+                            <p>Monday - Saturday: 8:00 AM - 6:00 PM<br>Sunday: 10:00 AM - 4:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="contact-form animated delay-1">
+                    <h3>Send Us a Message</h3>
+                    <form id="contactForm">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <input type="text" id="name" class="form-control" placeholder="Enter your full name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <input type="email" id="email" class="form-control" placeholder="Enter your email address" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" class="form-control" placeholder="Enter your phone number" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="service">Service Needed</label>
+                            <select id="service" class="form-control" required>
+                                <option value="">Select a service</option>
+                                <option value="office">Office Cleaning</option>
+                                <option value="residential">Residential Cleaning</option>
+                                <option value="waste">Waste Management</option>
+                                <option value="pest">Pest Control</option>
+                                <option value="multiple">Multiple Services</option>
+                                <option value="consultation">Free Consultation</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Your Message</label>
+                            <textarea id="message" class="form-control" rows="5" placeholder="Tell us about your cleaning needs, preferred date, and any specific requirements"></textarea>
+                        </div>
+                        <div class="contact-buttons">
+                            <button type="button" id="whatsappBtn" class="submit-btn whatsapp-btn">
+                                <i class="fab fa-whatsapp"></i> Send via WhatsApp
+                            </button>
+                            <button type="button" id="emailBtn" class="submit-btn email-btn">
+                                <i class="fas fa-envelope"></i> Send via Email
+                            </button>
+                        </div>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Developer Section -->
+    <section class="developer">
+        <div class="container">
+            <h3 class="animated">Need a Professional Website Like This?</h3>
+            <p class="animated">This stunning, responsive website was expertly designed and developed by Muhammad. If you're looking for an attractive, modern website for your business with advanced features, reach out to discuss your project.</p>
+            <a href="https://wa.me/2349019739256" class="developer-contact animated" target="_blank">
+                <i class="fab fa-whatsapp"></i> Contact Developer: 09019739256
+            </a>
+            <p style="margin-top: 20px; font-size: 0.9rem; opacity: 0.8;">* This contact is for website development only, not related to AFUWA Clean Environment services</p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-container">
+                <div class="footer-about">
+                    <div class="footer-logo">AFUWA<span>CLEAN</span></div>
+                    <p>Professional environmental and sanitation services in Potiskum, Yobe State. Committed to clean spaces and healthy lives through sustainable practices.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="https://wa.me/2349072910699" target="_blank"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home"><i class="fas fa-chevron-right"></i> Home</a></li>
+                        <li><a href="#services"><i class="fas fa-chevron-right"></i> Services</a></li>
+                        <li><a href="#process"><i class="fas fa-chevron-right"></i> Our Process</a></li>
+                        <li><a href="#ceo"><i class="fas fa-chevron-right"></i> CEO Profile</a></li>
+                        <li><a href="#contact"><i class="fas fa-chevron-right"></i> Contact Us</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Our Services</h4>
+                    <ul>
+                        <li><a href="#services"><i class="fas fa-check-circle"></i> Office Cleaning</a></li>
+                        <li><a href="#services"><i class="fas fa-check-circle"></i> Residential Cleaning</a></li>
+                        <li><a href="#services"><i class="fas fa-check-circle"></i> Waste Management</a></li>
+                        <li><a href="#services"><i class="fas fa-check-circle"></i> Pest Control</a></li>
+                        <li><a href="#contact"><i class="fas fa-check-circle"></i> Free Consultation</a></li>
+                    </ul>
+                </div>
+                <div class="footer-links">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><a href="https://maps.google.com/?q=Kandahar, Opposite First Bank, Potiskum, Yobe State" target="_blank"><i class="fas fa-map-marker-alt"></i> Kandahar, Opp. First Bank, Potiskum</a></li>
+                        <li><a href="tel:08104246598"><i class="fas fa-phone"></i> 08104246598</a></li>
+                        <li><a href="tel:09072910699"><i class="fas fa-phone"></i> 09072910699</a></li>
+                        <li><a href="https://wa.me/2349072910699" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp: 09072910699</a></li>
+                        <li><a href="mailto:info@afuwaclean.com"><i class="fas fa-envelope"></i> info@afuwaclean.com</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                <p>&copy; 2026 AFUWA Clean Environment. All rights reserved. | Officially Approved by Local Authorities | Website developed by <a href="https://wa.me/2349019739256" style="color: var(--secondary); text-decoration: none;" target="_blank">Muhammad</a></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Enhanced Chatbot with 11 Options -->
+    <div class="chatbot-container">
+        <div class="chatbot-toggle" id="chatbotToggle">
+            <i class="fas fa-comment-dots"></i>
+        </div>
+        <div class="chatbot-window" id="chatbotWindow">
+            <div class="chatbot-header">
+                <h4><i class="fas fa-robot"></i> AFUWA Assistant</h4>
+                <button class="close-chatbot" id="closeChatbot">&times;</button>
+            </div>
+            <div class="chatbot-body" id="chatbotBody">
+                <div class="chat-message bot-message">
+                    <div class="message-content">
+                        Hello! I'm AFUWA assistant. How can I help you today?
+                    </div>
+                </div>
+                <div class="chat-message bot-message">
+                    <div class="message-content">
+                        Choose from the options below or type your question:
+                    </div>
+                </div>
+                <div class="quick-questions">
+                    <button class="quick-question" data-question="What services do you offer?">Services Offered</button>
+                    <button class="quick-question" data-question="How much does office cleaning cost?">Office Cleaning Cost</button>
+                    <button class="quick-question" data-question="Do you provide residential cleaning?">Residential Cleaning</button>
+                    <button class="quick-question" data-question="What is your waste management process?">Waste Management</button>
+                    <button class="quick-question" data-question="Do you do pest control?">Pest Control</button>
+                    <button class="quick-question" data-question="Where are you located?">Our Location</button>
+                    <button class="quick-question" data-question="What are your working hours?">Working Hours</button>
+                    <button class="quick-question" data-question="Can I get a free quote?">Free Quote</button>
+                    <button class="quick-question" data-question="How do I book a service?">Book a Service</button>
+                    <button class="quick-question" data-question="Do you have any discounts?">Discounts Available</button>
+                    <button class="quick-question" data-question="What payment methods do you accept?">Payment Methods</button>
+                </div>
+            </div>
+            <div class="chatbot-input">
+                <input type="text" id="chatInput" placeholder="Type your message here...">
+                <button class="send-btn" id="sendBtn">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        // Mobile menu toggle
+        const mobileMenuBtn = document.getElementById('mobileMenuBtn');
+        const navLinks = document.getElementById('navLinks');
+        
+        mobileMenuBtn.addEventListener('click', () => {
+            navLinks.classList.toggle('active');
+            mobileMenuBtn.innerHTML = navLinks.classList.contains('active') ? 
+                '<i class="fas fa-times"></i>' : '<i class="fas fa-bars"></i>';
+        });
+        
+        // Close mobile menu when clicking a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('active');
+                mobileMenuBtn.innerHTML = '<i class="fas fa-bars"></i>';
+            });
+        });
+        
+        // Chatbot functionality
+        const chatbotToggle = document.getElementById('chatbotToggle');
+        const chatbotWindow = document.getElementById('chatbotWindow');
+        const closeChatbot = document.getElementById('closeChatbot');
+        const sendBtn = document.getElementById('sendBtn');
+        const chatInput = document.getElementById('chatInput');
+        const chatbotBody = document.getElementById('chatbotBody');
+        
+        chatbotToggle.addEventListener('click', () => {
+            chatbotWindow.style.display = 'block';
+            chatInput.focus();
+        });
+        
+        closeChatbot.addEventListener('click', () => {
+            chatbotWindow.style.display = 'none';
+        });
+        
+        // Quick question buttons
+        document.querySelectorAll('.quick-question').forEach(button => {
+            button.addEventListener('click', function() {
+                const question = this.getAttribute('data-question');
+                chatInput.value = question;
+                sendMessage();
+            });
+        });
+        
+        // Send message function
+        function sendMessage() {
+            const message = chatInput.value.trim();
+            if (message === '') return;
+            
+            // Add user message
+            const userMessage = document.createElement('div');
+            userMessage.className = 'chat-message user-message';
+            userMessage.innerHTML = `<div class="message-content">${message}</div>`;
+            chatbotBody.appendChild(userMessage);
+            
+            // Clear input
+            chatInput.value = '';
+            
+            // Scroll to bottom
+            chatbotBody.scrollTop = chatbotBody.scrollHeight;
+            
+            // Bot response after delay
+            setTimeout(() => {
+                let botResponse = '';
+                
+                // 11 possible responses based on common questions
+                if (message.toLowerCase().includes('service') || message.toLowerCase().includes('offer')) {
+                    botResponse = 'We offer Office Cleaning, Residential Cleaning, Waste Management, and Pest Control services. Which one interests you?';
+                } else if (message.toLowerCase().includes('cost') || message.toLowerCase().includes('price') || message.toLowerCase().includes('how much')) {
+                    botResponse = 'Our pricing depends on the service type and area size. Office cleaning starts from ₦15,000, residential from ₦10,000. Would you like a free customized quote?';
+                } else if (message.toLowerCase().includes('residential') || message.toLowerCase().includes('home')) {
+                    botResponse = 'Yes! We provide comprehensive residential cleaning including living rooms, bedrooms, kitchens, bathrooms, and outdoor spaces. We use eco-friendly products.';
+                } else if (message.toLowerCase().includes('waste') || message.toLowerCase().includes('garbage') || message.toLowerCase().includes('trash')) {
+                    botResponse = 'Our waste management includes collection, segregation, disposal, and recycling. We serve both residential and commercial clients with scheduled pickups.';
+                } else if (message.toLowerCase().includes('pest') || message.toLowerCase().includes('insect') || message.toLowerCase().includes('rodent')) {
+                    botResponse = 'Yes, we offer professional pest control for cockroaches, rats, mosquitoes, termites, and more. We use safe, approved methods with follow-up visits.';
+                } else if (message.toLowerCase().includes('location') || message.toLowerCase().includes('address') || message.toLowerCase().includes('where')) {
+                    botResponse = 'We are located at Kandahar, Opposite First Bank, Potiskum, Yobe State, Nigeria. Easy to find!';
+                } else if (message.toLowerCase().includes('hour') || message.toLowerCase().includes('time') || message.toLowerCase().includes('open')) {
+                    botResponse = 'We\'re open Monday-Saturday: 8AM-6PM, Sunday: 10AM-4PM. Emergency services available outside hours.';
+                } else if (message.toLowerCase().includes('quote') || message.toLowerCase().includes('free')) {
+                    botResponse = 'Yes! We provide free, no-obligation quotes. Please provide your contact details and service needs, or call us at 09072910699.';
+                } else if (message.toLowerCase().includes('book') || message.toLowerCase().includes('schedule') || message.toLowerCase().includes('appointment')) {
+                    botResponse = 'To book, call 08104246598 or 09072910699. You can also send us a WhatsApp message or fill our contact form. We\'ll confirm within 24 hours.';
+                } else if (message.toLowerCase().includes('discount') || message.toLowerCase().includes('promo') || message.toLowerCase().includes('offer')) {
+                    botResponse = 'We offer discounts for recurring services, first-time customers, and bundle packages. Call us to discuss the best option for you!';
+                } else if (message.toLowerCase().includes('payment') || message.toLowerCase().includes('pay') || message.toLowerCase().includes('method')) {
+                    botResponse = 'We accept cash, bank transfer, POS, and mobile money. Payment plans available for large projects.';
+                } else if (message.toLowerCase().includes('hello') || message.toLowerCase().includes('hi') || message.toLowerCase().includes('hey')) {
+                    botResponse = 'Hello! How can I assist you with our cleaning services today?';
+                } else {
+                    botResponse = 'Thank you for your message. For detailed information, please call us at 08104246598 or send a WhatsApp to 09072910699. You can also email info@afuwaclean.com';
+                }
+                
+                const botMessage = document.createElement('div');
+                botMessage.className = 'chat-message bot-message';
+                botMessage.innerHTML = `<div class="message-content">${botResponse}</div>`;
+                chatbotBody.appendChild(botMessage);
+                
+                // Scroll to bottom
+                chatbotBody.scrollTop = chatbotBody.scrollHeight;
+            }, 800);
+        }
+        
+        sendBtn.addEventListener('click', sendMessage);
+        
+        chatInput.addEventListener('keypress', (e) => {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+        
+        // Contact form - WhatsApp functionality
+        const whatsappBtn = document.getElementById('whatsappBtn');
+        const emailBtn = document.getElementById('emailBtn');
+        
+        whatsappBtn.addEventListener('click', () => {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !phone) {
+                alert('Please enter at least your name and phone number to send via WhatsApp.');
+                return;
+            }
+            
+            const serviceText = service ? `Service: ${document.getElementById('service').options[document.getElementById('service').selectedIndex].text}` : 'Service: Not specified';
+            const whatsappMessage = `Hello AFUWA Clean Environment!%0A%0AName: ${name}%0APhone: ${phone}%0AEmail: ${email}%0A${serviceText}%0AMessage: ${message}%0A%0AI would like to request a quote/service.`;
+            
+            window.open(`https://wa.me/2349072910699?text=${whatsappMessage}`, '_blank');
+        });
+        
+        // Contact form - Email functionality
+        emailBtn.addEventListener('click', () => {
+            const name = document.getElementById('name').value;
+            const email = document.getElementById('email').value;
+            const phone = document.getElementById('phone').value;
+            const service = document.getElementById('service').value;
+            const message = document.getElementById('message').value;
+            
+            if (!name || !email) {
+                alert('Please enter at least your name and email to send via email.');
+                return;
+            }
+            
+            const serviceText = service ? `Service: ${document.getElementById('service').options[document.getElementById('service').selectedIndex].text}` : 'Service: Not specified';
+            const subject = `Service Inquiry from ${name}`;
+            const body = `Name: ${name}%0D%0APhone: ${phone}%0D%0AEmail: ${email}%0D%0A${serviceText}%0D%0AMessage: ${message}%0D%0A%0D%0APlease contact me regarding your cleaning services.`;
+            
+            window.location.href = `mailto:info@afuwaclean.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+        });
+        
+        // Scroll animations
+        function checkVisibility() {
+            const elements = document.querySelectorAll('.animated');
+            const processLineFill = document.getElementById('processLineFill');
+            
+            elements.forEach(element => {
+                const elementTop = element.getBoundingClientRect().top;
+                const windowHeight = window.innerHeight;
+                
+                if (elementTop < windowHeight - 100) {
+                    element.classList.add('visible');
+                }
+            });
+            
+            // Process line animation
+            const processSection = document.querySelector('.process');
+            if (processSection) {
+                const processTop = processSection.getBoundingClientRect().top;
+                const processHeight = processSection.offsetHeight;
+                
+                if (processTop < windowHeight - 100 && processTop > -processHeight) {
+                    const scrollPercent = Math.max(0, Math.min(1, (windowHeight - processTop) / (processHeight + windowHeight)));
+                    processLineFill.style.width = `${scrollPercent * 100}%`;
+                }
+            }
+        }
+        
+        // Initial check on load
+        window.addEventListener('load', () => {
+            checkVisibility();
+            // Animate process line on load
+            setTimeout(() => {
+                document.getElementById('processLineFill').style.animation = 'processFill 2s ease forwards';
+            }, 500);
+        });
+        
+        // Check on scroll
+        window.addEventListener('scroll', checkVisibility);
+        
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function(e) {
+                e.preventDefault();
+                
+                const targetId = this.getAttribute('href');
+                if (targetId === '#') return;
+                
+                const targetElement = document.querySelector(targetId);
+                if (targetElement) {
+                    window.scrollTo({
+                        top: targetElement.offsetTop - 100,
+                        behavior: 'smooth'
+                    });
+                }
+            });
+        });
+        
+        // Header scroll effect
+        window.addEventListener('scroll', () => {
+            const header = document.querySelector('header');
+            if (window.scrollY > 100) {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = '0 10px 30px rgba(0, 0, 0, 0.1)';
+                header.style.backdropFilter = 'blur(10px)';
+            } else {
+                header.style.backgroundColor = 'rgba(255, 255, 255, 0.98)';
+                header.style.boxShadow = 'var(--shadow)';
+                header.style.backdropFilter = 'blur(10px)';
+            }
+        });
+        
+        // Add sound effect for chatbot toggle
+        chatbotToggle.addEventListener('click', () => {
+            // In a real implementation, you would play a sound
+            // For example: new Audio('notification.mp3').play();
+        });
+    </script>
+</body>
+</html>
